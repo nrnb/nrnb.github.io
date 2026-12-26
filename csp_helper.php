@@ -79,7 +79,7 @@ class Google_Spreadsheet
 		throw new Exception('Unable to add row to the spreadsheet');
 	}
 
-	// http://code.google.com/apis/spreadsheets/docs/2.0/reference.html#ListParameters
+	// https://code.google.com/apis/spreadsheets/docs/2.0/reference.html#ListParameters
 	function updateRow($row,$search)
 	{
 		if ($this->client instanceof Zend_Gdata_Spreadsheets AND $search)
@@ -119,7 +119,7 @@ class Google_Spreadsheet
 		return FALSE;
 	}
 
-	// http://code.google.com/apis/spreadsheets/docs/2.0/reference.html#ListParameters
+	// https://code.google.com/apis/spreadsheets/docs/2.0/reference.html#ListParameters
 	function getRows($search=FALSE)
 	{
 		$rows = array();

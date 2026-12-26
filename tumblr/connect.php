@@ -13,7 +13,7 @@ $consumer_secret = "gcdDozJpI2nF5nluEcozTZpWMvc0u75JQWjuebD8DMYDLt6oFt";
 
 // The callback URL is the script that gets called after the user authenticates with tumblr
 // In this example, it would be the included callback.php
-$callback_url = "http://nrnb.org/tumblr/pubpost.php";
+$callback_url = "https://nrnb.org/tumblr/pubpost.php";
 
 // Let's begin.  First we need a Request Token.  The request token is required to send the user
 // to Tumblr's login page.
