@@ -68,7 +68,7 @@ Project Title: $title%0D
 Collaborator: $nrnbcontact (cc'd)%0D%0D
 
 Link to custom update form:%0D 
-http://nrnb.org/csp.php?id=$subid%0D%0D
+https://nrnb.org/csp.php?id=$subid%0D%0D
 
 Collaborations are at the core of NRNB, providing a critical feedback loop in the development and dissemination of network biology tools. They clearly enrich our work and we hope they benefit you directly as well.%0D%0D
 
@@ -89,7 +89,7 @@ apico@gladstone.ucsf.edu%0D
 	  $splitpubs = split(',', $pubs);
 	  $publinks = "";
 	  foreach($splitpubs as $p){
-	  	$publinks .= "http://www.ncbi.nlm.nih.gov/pubmed/$p ";
+	  	$publinks .= "https://pubmed.ncbi.nlm.nih.gov/$p ";
 	  }
 	  $ifpubs = "Publication(s): $publinks";
 	}
@@ -106,7 +106,7 @@ Four years ago we launched the National Resource for Network Biology (http://nrn
 
 Now we are up for renewal and we need your help.  We want your feedback on your experience collaborating with an NRNB group. We've prepare a super simple, single question survey. It'll take less than 2 minutes!%0D%0D
 
-http://nrnb.org/outreach.html#feedback%0D%0D
+https://nrnb.org/outreach.html#feedback%0D%0D
 
 NRNB collaborator: $nrnbcontact%0D
 Project title: $title%0D 

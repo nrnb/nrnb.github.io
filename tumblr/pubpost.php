@@ -24,7 +24,7 @@ label textarea{
 </label>
 <br />
 <label>Image URL
-<input type="text" name="image" id="image" size="150" value="http://www.ncbi.nlm.nih.gov/corecgi/tileshop/tileshop.fcgi?p=PMC3&id=240897&s=15&r=1&c=2" />
+<input type="text" name="image" id="image" size="150" value="https://www.ncbi.nlm.nih.gov/corecgi/tileshop/tileshop.fcgi?p=PMC3&id=240897&s=15&r=1&c=2" />
 </label>
 <br />
 <label>Extra message
@@ -71,7 +71,7 @@ $issue = $pma_results[0]["issue"];
 $vol = $pma_results[0]["volume"];
 
 // check for returned data or msg user to try again
-$publink = "http://www.ncbi.nlm.nih.gov/pubmed/$pmid";
+$publink = "https://pubmed.ncbi.nlm.nih.gov/$pmid";
 $pubcaption = "<p>$title<br /><a href=\"$publink\">$authors ($year) $journal $issue($vol).</a></p>$extra";
 
 // Start a session, load the library

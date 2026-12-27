@@ -1,23 +1,11 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN">
-<html>
+<html lang="en">
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
 <title>Mosaic User Manual</title>
+    <meta name="description" content="And if you end up using Mosaic in your research, please cite this publication: Chao Z, Hanspers K, Kuchinsky A, Salomonis N, Xu D, and Pico AR. Mosaic:">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link href="mosaic.css" rel="stylesheet" type="text/css" />
-
-<script type="text/javascript">
-
-  var _gaq = _gaq || [];
-  _gaq.push(['_setAccount', 'UA-428666-1']);
-  _gaq.push(['_trackPageview']);
-
-  (function() {
-    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-  })();
-
-</script>
 
 </head>
 
@@ -28,7 +16,7 @@
 <div id="header">
 
 <div id="header-image"><img
-	src="images/mosaic-banner-transparent2.png" alt="image" /></div>
+	src="images/mosaic-banner-transparent2.png" alt="Mosaic banner" /></div>
 
 <div id="header-text">MOSAIC</div>
 <div id="header-subtext">GO network annotation and partition in
@@ -52,79 +40,79 @@ Cytoscape</div>
 
 <div id="main">
 <a name="intro"></a>
-<div id="titletext" class="green">Introduction</div>
+<div class="green titletext">Introduction</div>
 
-<div id="main-text-full">Mosaic performs network annotation and
+<div class="main-text-full" >Mosaic performs network annotation and
 interactive partitioning driven by the <a
-	href="http://www.geneontology.org">Gene Ontology</a>. The Mosaic
+	href="https://www.geneontology.org">Gene Ontology</a>. The Mosaic
 algorithm works by first annotating the network with GO terms, followed
 by partitioning the network into a series of subnetworks based on the
 biological process annotation of nodes. <br />
-Mosaic was created as a <a href="http://code.google.com/soc/">Google
+Mosaic was created as a <a href="https://summerofcode.withgoogle.com//">Google
 Summer of Code</a> project by Chao Zhang in collaboration with the <a
-	href="http://nrnb.org">National Resource for Network Biology</a>
+	href="https://nrnb.org">National Resource for Network Biology</a>
 (NRNB). Please <a href="mailto:czhmu2010@gmail.com">contact us</a> with
 any feedback or questions.
 
 <p>
 And if you end up using Mosaic in your research, please cite this publication:
-<br /><a href="http://bioinformatics.oxfordjournals.org/content/early/2012/05/09/bioinformatics.bts278.full.pdf+html"><small>Chao Z, Hanspers K, Kuchinsky A, Salomonis N, Xu D, and Pico AR. <i>Mosaic: Making Biological Sense of Complex Networks</i>. <b>Bioinformatics</b> 2012, 28, 14:1943-4. 
+<br /><a href="https://bioinformatics.oxfordjournals.org/content/early/2012/05/09/bioinformatics.bts278.full.pdf+html"><small>Chao Z, Hanspers K, Kuchinsky A, Salomonis N, Xu D, and Pico AR. <i>Mosaic: Making Biological Sense of Complex Networks</i>. <b>Bioinformatics</b> 2012, 28, 14:1943-4. 
 </small></a>
 </p>
-<p>Mosaic is supported by the <a href="http://nrnb.org">National Resource for Network Biology</a> (P41 GM103504).</p>
+<p>Mosaic is supported by the <a href="https://nrnb.org">National Resource for Network Biology</a> (P41 GM103504).</p>
 </div>
 
 
-<div id="divider"></div>
+<div class="divider" ></div>
 
 <a name="download"></a>
-<div id="titletext" class="green">Download</div>
-<div id="main-text-full">To install, place the following jar files
-in the plugins directory of your <a href="http://cytoscape.org">Cytoscape installation</a>:
-<div id="titletext"><a href="Mosaic.jar"><img
-	src="images/download.png" width=30 valign="bottom" />Download
+<div class="green titletext">Download</div>
+<div class="main-text-full" >To install, place the following jar files
+in the plugins directory of your <a href="https://cytoscape.org">Cytoscape installation</a>:
+<div class="titletext" ><a href="Mosaic.jar"><img
+	src="images/download.png" width=30 valign="bottom"  alt="Download icon">Download
 Mosaic.jar (3MB)</a></div>
-<div id="main-text-full"><b>Version 1.1.</b> <br />Note that Mosaic requires the CyThesaurus
+<div class="main-text-full" ><b>Version 1.1.</b> <br />Note that Mosaic requires the CyThesaurus
 plugin, version 1.3.1 or higher:</div>
-<div id="titletext"><a href="CyThesaurus.jar"><img
-	src="images/download.png" width=30 valign="bottom" />Download
+<div class="titletext" ><a href="CyThesaurus.jar"><img
+	src="images/download.png" width=30 valign="bottom"  alt="Download icon">Download
 CyThesaurus.jar (5MB)</a></div>
 
-<p>Mosaic is an <a href="http://www.apache.org/licenses/LICENSE-2.0">open
+<p>Mosaic is an <a href="https://www.apache.org/licenses/LICENSE-2.0">open
 source</a> project. Feel free to <a href="mailto:czhmu2010@gmail.com">contact us</a>
 with any questions.</div>
 
-<div id="divider"></div>
+<div class="divider" ></div>
 
 <a name="techdocs"></a>
-<div id="titletext" class="green">Technical documentation</div>
+<div class="green titletext">Technical documentation</div>
 
-<div id="main-text-full">The Mosaic algorithm workflow is
+<div class="main-text-full" >The Mosaic algorithm workflow is
 explained in the below graphic. Click to enlarge.</div>
 
 <a href="images/2011-0909-Developer-workflow.png"><img
 	src="images/2011-0909-Developer-workflow-thumb.png" vspace=20
 	alt="Mosaic workflow" /></a>
 
-<div id="divider"></div>
+<div class="divider" ></div>
 
 <a name="runningmosaic"></a>
-<div id="titletext" class="green">Running Mosaic</div>
+<div class="green titletext">Running Mosaic</div>
 
 
-<div id="subtitletext-2" class="yellow">Load network</div>
-<div id="main-text-full">
+<div class="yellow subtitletext-2">Load network</div>
+<div class="main-text-full" >
 <ol>
 	<li>Select a network to load under <i>File>Import Network
 	(Multiple File Types)</i>. The network can be in any of the <a
-		href="http://cytoscape.org/manual/Cytoscape2_8Manual.html#Supported%20Network%20File%20Formats">Cytoscape
+		href="https://cytoscape.org/manual/Cytoscape2_8Manual.html#Supported%20Network%20File%20Formats">Cytoscape
 	supported network file formats</a>.</li>
 </ol>
 <b>Download sample file: <a href="mosaic-demo-yeast.sif"> mosaic-demo-yeast.sif (14KB)</a></b></div>
 
-<div id="subtitletext-2" class="yellow">Retrieve database and
+<div class="yellow subtitletext-2">Retrieve database and
 annotation information</div>
-<div id="main-text-full">
+<div class="main-text-full" >
 <ol>
 	<li>Start Mosaic by selecting <i>Plugins>Mosaic</i>.</li>
 
@@ -144,9 +132,9 @@ annotation information</div>
 </ol>
 </div>
 
-<div id="subtitletext-2" class="yellow">Finalizing Mosaic
+<div class="yellow subtitletext-2">Finalizing Mosaic
 parameters</div>
-<div id="main-text-full">
+<div class="main-text-full" >
 <ol>
 	<li>In the <i>Select Attributes</i> section, verify that the
 	correct attributes are selected.
@@ -181,11 +169,11 @@ parameters</div>
 </ol>
 </div>
 
-<div id="divider"></div>
+<div class="divider" ></div>
 
 <a name="results"></a>
-<div id="titletext" class="green">Navigating the results</div>
-<div id="main-text-full">When partitioning is complete,
+<div class="green titletext">Navigating the results</div>
+<div class="main-text-full" >When partitioning is complete,
 subnetworks will be displayed as tiles as shown below. In addition to
 subnetworks representing GO biological process terms, the display also
 includes an <a href="#overview">overview network</a> (top left tile) and
@@ -194,7 +182,7 @@ the original network (bottom right tile).</div>
 <img src="images/mosaicresults.png" width="700" vspace=10
 	alt="Mosaic Results" />
 
-<div id="main-text-full">In the Mosaic tab in the left-side
+<div class="main-text-full" >In the Mosaic tab in the left-side
 Control Panel, all subnetworks will be listed, including subnetworks
 that fall outside <a href="#thresholds">defined thresholds</a>.
 <ul>
@@ -205,8 +193,8 @@ that fall outside <a href="#thresholds">defined thresholds</a>.
 </ul>
 </div>
 
-<div id="subtitletext-2" class="yellow">Subnetwork view</div>
-<div id="main-text-full">Each subnetwork represents a biological
+<div class="yellow subtitletext-2">Subnetwork view</div>
+<div class="main-text-full" >Each subnetwork represents a biological
 process and the layout is controlled by cellular component annotation
 using a pre-set template. Node coloring is determined by molecular
 function annotation, by default.</div>
@@ -214,7 +202,7 @@ function annotation, by default.</div>
 <img src="images/mosaic-subnetwork.png" width="600" vspace=10
 	alt="Mosaic Subnetwork" />
 
-<div id="main-text-full">The network can be manipulated like any
+<div class="main-text-full" >The network can be manipulated like any
 other Cytoscape network:
 <ul>
 	<li>Move nodes by click and drag to optimize the layout.</li>
@@ -242,9 +230,9 @@ click the <i>Select nodes</i> button.
 </div>
 
 <a name="deeper"></a>
-<div id="subtitletext-2" class="yellow">Partitioning deeper into
+<div class="yellow subtitletext-2">Partitioning deeper into
 select subnetworks</div>
-<div id="main-text-full">It is possible to partition a select
+<div class="main-text-full" >It is possible to partition a select
 branch of the subnetwork tree after an initial analysis is completed.
 This works on any non-end branch whos sub-branches did not result in any
 subnetworks in the initial partition. For example, if none of the
@@ -253,7 +241,7 @@ subnetworks will not be automatically created, but these could still be
 paritioned manually using this process.</div>
 <img src="images/mosaic-deeper.png" width="400" vspace=10
 	alt="Mosaic Overview" />
-<div id="main-text-full">
+<div class="main-text-full" >
 <ol>
 	<li>Select a non-end branch by clicking on it in the Mosaic tab in
 	the <i>Control Panel</i>.</li>
@@ -265,13 +253,13 @@ Note that Mosaic will use the same parameters for paritioning as were
 selected in the original analysis.</div>
 
 <a name="overview"></a>
-<div id="subtitletext-2" class="yellow">Overview network</div>
-<div id="main-text-full">In addition to the subnetworks, an
+<div class="yellow subtitletext-2">Overview network</div>
+<div class="main-text-full" >In addition to the subnetworks, an
 overview network is also created in which each subnetwork is represented
 as a node. The size of each node represents the number of nodes in that
 subnetwork, and the line thickness represents the number of connections
 between two subnetworks. You can adjust the edge widths using <a
-	href="http://www.cytoscape.org/manual/Cytoscape2_8Manual.html#Advanced Topics">Viz
+	href="https://www.cytoscape.org/manual/Cytoscape2_8Manual.html#Advanced Topics">Viz
 Mapper</a>.
 <img src="images/mosaic-overview.png" width="300" vspace=10
 	alt="Mosaic Overview" /> 
@@ -285,14 +273,14 @@ The attributes are
 <li>overlapCount: number of nodes in common (edge attribute)</li>
 </ul>
 </div>
-<div id="divider"></div>
+<div class="divider" ></div>
 
 <a name="examples"></a>
-<div id="titletext" class="green">Example usage</div>
+<div class="green titletext">Example usage</div>
 
 <a name="annotations"></a>
-<div id="subtitletext-2" class="yellow">Loading alternative annotations for node coloring</div>
-<div id="main-text-full">Annotations other than GO can be used for partitioning and node coloring in Mosaic. The annotation data can
+<div class="yellow subtitletext-2">Loading alternative annotations for node coloring</div>
+<div class="main-text-full" >Annotations other than GO can be used for partitioning and node coloring in Mosaic. The annotation data can
 be imported as node attributes. The below instructions assume that the annotation data is available in a simple text file, and that the
 primary identifier in the annotation file is the same as that used for nodes in the network. This example explains how to use information 
 on predicted miRNA binding site for node coloring.
@@ -319,27 +307,27 @@ Click <i>Annotate</i> to annotate the network with GO for partitioning and layou
 </ol></div>
 
 
-<div id="divider"></div>
+<div class="divider" ></div>
 
 <a name="problems"></a>
-<div id="titletext" class="green">Potential issues and error messages</div>
+<div class="green titletext">Potential issues and error messages</div>
 
-<div id="main-text-full">If these descriptions do not help address a problem you are experiencing, please <a href="mailto:czhmu2010@gmail.com">contact us</a>.</div> 
-<div id=subtitletext-2>Make sure you only have one copy of Mosaic and CyThesaurus installed. </div>
-<div id="main-text-full">If you install using the Cytoscape Plugin Manager and also download and install the jars from this website, then there will be conflicts and odd behaviors. This is true for any Cytoscape plugin. You can remove manually installed plugins from the plugin folder in your Cytoscape installation; and you can remove managed plugins from Plugins>Plugins Manager.</div>
-<div id=subtitletext-2>Mosaic can not annotate yeast networks using SGD IDs, like S000006332.</div>
-<div id="main-text-full">Mosaic isn''t able to translate SGD IDs to Ensembl, so the annotation of networks with these IDs fails. We will fix address 
+<div class="main-text-full" >If these descriptions do not help address a problem you are experiencing, please <a href="mailto:czhmu2010@gmail.com">contact us</a>.</div> 
+<div class="subtitletext-2">Make sure you only have one copy of Mosaic and CyThesaurus installed. </div>
+<div class="main-text-full" >If you install using the Cytoscape Plugin Manager and also download and install the jars from this website, then there will be conflicts and odd behaviors. This is true for any Cytoscape plugin. You can remove manually installed plugins from the plugin folder in your Cytoscape installation; and you can remove managed plugins from Plugins>Plugins Manager.</div>
+<div class="subtitletext-2">Mosaic can not annotate yeast networks using SGD IDs, like S000006332.</div>
+<div class="main-text-full" >Mosaic isn''t able to translate SGD IDs to Ensembl, so the annotation of networks with these IDs fails. We will fix address 
 this in a future release. In the meantime, work with another identifier (e.g., YPR128C).</div>
-<div id=subtitletext-2>Error message: "Please load a network first!"</div>
-<div id="main-text-full">You must have at least one network loaded in Cytoscape before running Mosaic.</div>
-<div id=subtitletext-2>Error message: "CyThesaurus 1.31 or later verion is necessary for runing Mosaic!" </div>
-<div id="main-text-full">CyThesaurus 1.31 or later version is required by Mosaic for annotating networks and earlier versions might cause inconsistent issues. You can get the latest version at the top of this page. Be sure to uninstall older versions first.</div>
-<div id=subtitletext-2>Error message: "You need internet connection for downloading databases."</div>
-<div id="main-text-full">Mosaic supports many species and cannot distributed them all inside plugin. So, the first time you work with a given species, an internet connection is required to download the species-specific database files. Subsequent runs for this species will work offline.</div>
-<div id=subtitletext-2>Error message: "Building *** subnetworks may take a while. Are you sure you want to proceed?"</div>
-<div id="main-text-full">The message means that the current network contains more than 100 subnetworks and partitioning procedure will take longer. You can decline and then try decreasing the level to which to partition or try reannotating with GOslim (if you were working with GOfull).</div>
-<div id=subtitletext-2>Error message: "Selected attribute does not match layout template".</div>
-<div id="main-text-full">This message appears when the full GO hierarchy is used to annotate nodes, as opposed to Mosaic-specific GO slim. If your network is
+<div class="subtitletext-2">Error message: "Please load a network first!"</div>
+<div class="main-text-full" >You must have at least one network loaded in Cytoscape before running Mosaic.</div>
+<div class="subtitletext-2">Error message: "CyThesaurus 1.31 or later verion is necessary for runing Mosaic!" </div>
+<div class="main-text-full" >CyThesaurus 1.31 or later version is required by Mosaic for annotating networks and earlier versions might cause inconsistent issues. You can get the latest version at the top of this page. Be sure to uninstall older versions first.</div>
+<div class="subtitletext-2">Error message: "You need internet connection for downloading databases."</div>
+<div class="main-text-full" >Mosaic supports many species and cannot distributed them all inside plugin. So, the first time you work with a given species, an internet connection is required to download the species-specific database files. Subsequent runs for this species will work offline.</div>
+<div class="subtitletext-2">Error message: "Building *** subnetworks may take a while. Are you sure you want to proceed?"</div>
+<div class="main-text-full" >The message means that the current network contains more than 100 subnetworks and partitioning procedure will take longer. You can decline and then try decreasing the level to which to partition or try reannotating with GOslim (if you were working with GOfull).</div>
+<div class="subtitletext-2">Error message: "Selected attribute does not match layout template".</div>
+<div class="main-text-full" >This message appears when the full GO hierarchy is used to annotate nodes, as opposed to Mosaic-specific GO slim. If your network is
 already annotated with GO terms, make sure to re-annotate the network in Mosaic, to ensure that the correct GO annotations are used.</div>
 
 
@@ -353,5 +341,13 @@ already annotated with GO terms, make sure to re-annotate the network in Mosaic,
 </div>
 </div>
 
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YSBTBF5042"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YSBTBF5042');
+</script>
 </body>
 </html>

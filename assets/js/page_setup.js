@@ -7,7 +7,7 @@
     '<div class="navbar-inner">' +
         '<div class="container">' +
             '<a class="brand" href="index.html">' +
-                '<img src="images/NRNB_white_22.png" alt="image"/>' +
+                '<img src="images/NRNB_white_22.png" alt="NRNB logo"/>' +
             '</a>' +
             '<ul class="nav">' +
                 '<li class="dropdown">' +
