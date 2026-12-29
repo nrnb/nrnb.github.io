@@ -109,11 +109,67 @@
     '</div>' +
     '</div>';
     $(document).ready(function() {
+        var dropdowns = $('.navbar .dropdown');
+        var toggles = dropdowns.children('.dropdown-toggle');
+
+        function setExpanded(dropdown, expanded) {
+          $(dropdown).children('.dropdown-toggle').attr('aria-expanded', String(expanded));
+        }
+
+        function closeMenu(dropdown) {
+          $(dropdown).find('.dropdown-menu').stop(true, true).hide();
+          setExpanded(dropdown, false);
+        }
+
+        toggles.attr({ role: 'button', 'aria-expanded': 'false' });
+
         // Show the dropdown menu on hover
-        $('.dropdown').hover(function() {
+        dropdowns.hover(function() {
           $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeIn(300);
+          setExpanded(this, true);
         }, function() {
           $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeOut(300);
+          setExpanded(this, false);
+        });
+
+        // Enter and screen readers trigger a click with detail 0. Real mouse
+        // clicks and taps are skipped because hover already handles them.
+        toggles.on('click', function(ev) {
+          if (ev.originalEvent && ev.originalEvent.detail !== 0) {
+            return;
+          }
+          ev.preventDefault();
+          var dropdown = this.parentNode;
+          if ($(this).attr('aria-expanded') === 'true') {
+            closeMenu(dropdown);
+          } else {
+            $(dropdown).find('.dropdown-menu').stop(true, true).show();
+            setExpanded(dropdown, true);
+          }
+        });
+
+        // Links do not respond to Space by default, but buttons should.
+        toggles.on('keydown', function(ev) {
+          if (ev.which === 32) {
+            ev.preventDefault();
+            this.click();
+          }
+        });
+
+        // Escape closes the menu and returns focus to its toggle.
+        dropdowns.on('keydown', function(ev) {
+          var toggle = $(this).children('.dropdown-toggle');
+          if (ev.which === 27 && toggle.attr('aria-expanded') === 'true') {
+            closeMenu(this);
+            toggle.focus();
+          }
+        });
+
+        // Close the menu when focus leaves it, unless the mouse is over it.
+        dropdowns.on('focusout', function(ev) {
+          if (!$.contains(this, ev.relatedTarget) && !$(this).is(':hover')) {
+            closeMenu(this);
+          }
         });
       });
 
