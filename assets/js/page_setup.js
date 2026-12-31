@@ -93,7 +93,7 @@
                 '</li>' +
                 '<li class="dropdown">' +
                     '<a href="#" class="dropdown-toggle">Collaboration <b class="caret"></b></a>' +
-                    '<ul class="dropdown-menu">' +
+                    '<ul class="dropdown-menu" id="collaboration-menu">' +
                     '<li><a href="outreach.html"><b>Collaboration</b></a></li>' +
                         '<li class="divider"></li>' +
                         '<li><a href="gsoc.html">Google Summer of Code</a></li>' +
@@ -173,5 +173,8 @@ $(function () {
     $('#training-menu').click(function(ev) {
         var locHash = ev.target.href.split("#");
         selectTab('#' + locHash[1]);
+    });
+    $('#collaboration-menu a').click(function() {
+        selectTab(this.hash);
     });
 });
